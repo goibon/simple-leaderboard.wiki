@@ -1,4 +1,3 @@
-# Getting Started
 This is a quickstart guide to using [Simple Leaderboard](https://github.com/goibon/simple-leaderboard) with [leaderboard-js](https://github.com/goibon/leaderboard-js) as backend.
 
 ## Setup
